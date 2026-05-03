@@ -1,0 +1,6 @@
+streamlit==1.30.0
+pandas>=2.0
+openpyxl>=3.1
+plotly>=5.18
+akshare>=1.12  # 行情数据源，用于一键更新现价
+requests>=2.28
